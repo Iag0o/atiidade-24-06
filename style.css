@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+}
+
+.topo{
+    background:#310202;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    max-width:600px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+img{
+    width:250px;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+.bloco{
+    margin-top:20px;
+}
+
+h2{
+    color:#0a3d62;
+}
